@@ -6,6 +6,8 @@ source "https://rubygems.org"
 
 gem "github-pages", "~> 233"
 
+gem "openssl", "~> 4.0.2"
+
 # gem "jekyll-readme-index", "~> 0.3.0"
 
 gem "csv", "~> 3.3.5"
