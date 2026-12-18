@@ -25,3 +25,7 @@ title: Blog
 <!--- - 2019-08-03 - [Orthopaedic Surgeon](/cv/#previous)--->
 <!--- - 2024-08-25 - [AI Engineer](#ai)--->
 <!--- - 2026-07-28 - [PhD Candidate](/cv/#current)--->
+
+<div id="phd">/phd/</div>
+
+- 2021-11-05 - [ResearchWaste.info](https://researchwaste.info)
